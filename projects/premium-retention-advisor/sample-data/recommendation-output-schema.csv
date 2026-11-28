@@ -1,0 +1,2 @@
+run_date,cust_id,rm_id,renewal_window_days,risk_reason_1,risk_reason_2,risk_reason_3,recommended_offer_id,recommended_email_message,message_sent
+2026-11-28,CUST-SYN-001,RM-SYN-01,45,low_spend,no_lounge_visits,no_redemptions,OFFER-SYN-LOW,"Synthetic example only: RM may review available renewal options.",No

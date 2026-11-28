@@ -1,0 +1,46 @@
+{
+  "format": "sanitized-zapier-agent-archive",
+  "portability": "Documentation snapshot; not a direct import file",
+  "name": "Linkedin_Content_Posting_Agent",
+  "workflow": {
+    "name": "Linkedin_Content_Posting_Agent Workflow",
+    "type": "BOT_DIRECT_MESSAGE",
+    "enabled": false,
+    "instructions_file": "instructions.md",
+    "trigger": {
+      "name": "On Demand",
+      "description": "Start the agent when the user decides to.",
+      "type": "read",
+      "authentication_required": false,
+      "required_input_fields": [
+        null
+      ]
+    },
+    "actions": [
+      {
+        "name": "LinkedIn: Create Share Update",
+        "app": "LinkedIn",
+        "description": "Posts a status update sharing some content.",
+        "type": "write",
+        "authentication_required": true,
+        "required_input_fields": [
+          "comment",
+          "content__title",
+          "visibility__code",
+          "content__description",
+          "content__submitted_url",
+          "content__submitted_image_url"
+        ]
+      }
+    ]
+  },
+  "configured_apps": [
+    "LinkedIn"
+  ],
+  "redactions": [
+    "Agent/account/workflow/authentication IDs",
+    "Account owner metadata",
+    "Authentication references and configured action values",
+    "Personal email addresses and profile/location/employer details in instructions"
+  ]
+}

@@ -1,0 +1,3 @@
+offer_id,name,eligibility_rule_text,cost_band,playbook_copy
+OFFER-SYN-LOW,Sample Fee Review,"Synthetic test: premium tier and at least two risk signals",LOW,"A relationship manager may review the account's available renewal options."
+OFFER-SYN-MED,Sample Benefit Check,"Synthetic test: at least one service issue or benefit denial",MEDIUM,"A relationship manager may review whether current benefits fit the customer's needs."

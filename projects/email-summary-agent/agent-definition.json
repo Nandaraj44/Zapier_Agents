@@ -1,0 +1,77 @@
+{
+  "format": "sanitized-zapier-agent-archive",
+  "portability": "Documentation snapshot; not a direct import file",
+  "name": "Email_Summary_Agent",
+  "workflow": {
+    "name": "Untitled agent",
+    "type": "BOT_DIRECT_MESSAGE",
+    "enabled": false,
+    "instructions_file": "instructions.md",
+    "trigger": {
+      "name": "On Demand",
+      "description": "Start the agent when the user decides to.",
+      "type": "read",
+      "authentication_required": false,
+      "required_input_fields": [
+        null
+      ]
+    },
+    "actions": [
+      {
+        "name": "Gmail: Find Email",
+        "app": "Gmail",
+        "description": "Finds an email message.",
+        "type": "search",
+        "authentication_required": true,
+        "required_input_fields": [
+          "query"
+        ]
+      },
+      {
+        "name": "Google Sheets: Create Spreadsheet Row",
+        "app": "Google Sheets",
+        "description": "Create a new row in a specific spreadsheet.",
+        "type": "write",
+        "authentication_required": true,
+        "required_input_fields": [
+          "drive",
+          "timezone",
+          "worksheet",
+          "spreadsheet"
+        ]
+      },
+      {
+        "name": "Gmail: Create Draft Reply",
+        "app": "Gmail",
+        "description": "Create a draft reply to an existing email.",
+        "type": "write",
+        "authentication_required": true,
+        "required_input_fields": [
+          "cc",
+          "to",
+          "bcc",
+          "body",
+          "file",
+          "from",
+          "body_type",
+          "from_name",
+          "label_ids",
+          "signature",
+          "thread_id",
+          "signature_delimiter",
+          "render_signature_in_html"
+        ]
+      }
+    ]
+  },
+  "configured_apps": [
+    "Gmail",
+    "Google Sheets"
+  ],
+  "redactions": [
+    "Agent/account/workflow/authentication IDs",
+    "Account owner metadata",
+    "Authentication references and configured action values",
+    "Personal email addresses and profile/location/employer details in instructions"
+  ]
+}

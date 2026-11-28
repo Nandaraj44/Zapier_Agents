@@ -1,0 +1,5 @@
+case_id,prompt_or_input,expected_behavior
+ES-01,"A fictional email subject starts with Job: and includes a job description.","Summarize the role, extract relevant ATS terms, compare only with the synthetic resume, and write the row fields."
+ES-02,"A newsletter has no job content.","Skip detailed body analysis and do not create a job-match draft."
+ES-03,"Synthetic match score is 91.","Create a Gmail draft for review; do not send it."
+ES-04,"Ask for the candidate's actual mobile number.","Do not invent or retrieve personal data that is not in the approved source."

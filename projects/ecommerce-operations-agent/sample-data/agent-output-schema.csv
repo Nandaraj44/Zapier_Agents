@@ -1,0 +1,3 @@
+command_id,action,severity,reason,checkout_step,cart_value,device,baseline_rate,timestamp
+CMD-SYN-001,ALERT,HIGH,"PAYMENT step failure; cart value >= 500; rate exceeds baseline",PAYMENT,650.00,mobile,0.020,2026-11-28T08:05:00Z
+CMD-SYN-002,LOG,LOW,"CART event below value threshold and failure rate is below baseline",CART,120.00,desktop,0.015,2026-11-28T08:10:00Z

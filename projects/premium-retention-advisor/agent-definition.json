@@ -1,0 +1,86 @@
+{
+  "format": "sanitized-zapier-agent-archive",
+  "portability": "Documentation snapshot; not a direct import file",
+  "name": "Premium Customer Retention Advisor",
+  "workflow": {
+    "name": "Premium Customer Retention Advisor Workflow",
+    "type": "TRIGGER",
+    "enabled": false,
+    "instructions_file": "instructions.md",
+    "trigger": {
+      "name": "Google Sheets: New Spreadsheet Row (Team Drive)",
+      "description": "Triggers when a new row is added to the bottom of a Google Team Drive spreadsheet.",
+      "type": "read",
+      "authentication_required": true,
+      "required_input_fields": [
+        "worksheet",
+        "spreadsheet"
+      ]
+    },
+    "actions": [
+      {
+        "name": "Gmail: Send Email",
+        "app": "Gmail",
+        "description": "Create and send a new email message.",
+        "type": "write",
+        "authentication_required": true,
+        "required_input_fields": [
+          "cc",
+          "to",
+          "bcc",
+          "body",
+          "file",
+          "from",
+          "subject",
+          "reply_to",
+          "body_type",
+          "from_name",
+          "label_ids",
+          "signature",
+          "send_to_groups",
+          "signature_delimiter",
+          "render_signature_in_html"
+        ]
+      },
+      {
+        "name": "Google Sheets: Create Spreadsheet Row",
+        "app": "Google Sheets",
+        "description": "Create a new row in a specific spreadsheet.",
+        "type": "write",
+        "authentication_required": true,
+        "required_input_fields": [
+          "drive",
+          "timezone",
+          "worksheet",
+          "spreadsheet"
+        ]
+      },
+      {
+        "name": "Google Sheets: Get Many Spreadsheet Rows (Advanced)",
+        "app": "Google Sheets",
+        "description": "Return up to 1,500 rows as a single JSON value or as line items.",
+        "type": "search",
+        "authentication_required": true,
+        "required_input_fields": [
+          "drive",
+          "range",
+          "first_row",
+          "row_count",
+          "worksheet",
+          "spreadsheet",
+          "output_format"
+        ]
+      }
+    ]
+  },
+  "configured_apps": [
+    "Gmail",
+    "Google Sheets"
+  ],
+  "redactions": [
+    "Agent/account/workflow/authentication IDs",
+    "Account owner metadata",
+    "Authentication references and configured action values",
+    "Personal email addresses and profile/location/employer details in instructions"
+  ]
+}

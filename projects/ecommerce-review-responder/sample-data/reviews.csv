@@ -1,0 +1,6 @@
+row_number,review_id,review_text,mail_draft
+2,REV-SYN-001,"The charger stopped working after two days. I am disappointed.",
+3,REV-SYN-002,"The package arrived on time and works as expected.",
+4,REV-SYN-003,"The color looks nice.",
+5,REV-SYN-004,,
+6,REV-SYN-005,"The zipper broke on the first use.","Existing draft: previously reviewed; do not reprocess"

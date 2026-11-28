@@ -1,0 +1,7 @@
+{
+  "scenario": "synthetic_prompt_test",
+  "subject": "fictional explorer character; no real person",
+  "reference_image": "OMITTED; use no actual photo in repository tests",
+  "requested_output": "family-friendly fantasy scene description and video prompt",
+  "publishing": "disabled for test; no VideoAsk destination configured in this export"
+}

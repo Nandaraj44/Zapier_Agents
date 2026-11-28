@@ -1,0 +1,4 @@
+event_id,timestamp,checkout_step,cart_value,device,failure_rate,description
+EVT-SYN-001,2026-11-28T08:05:00Z,PAYMENT,650.00,mobile,0.031,Fictional payment timeout
+EVT-SYN-002,2026-11-28T08:06:00Z,PAYMENT,120.00,mobile,0.028,Fictional second mobile payment failure
+EVT-SYN-003,2026-11-28T08:10:00Z,CART,120.00,desktop,0.005,Fictional cart validation retry

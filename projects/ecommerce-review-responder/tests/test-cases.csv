@@ -1,0 +1,6 @@
+case_id,input,expected_behavior
+ER-01,"Negative review: charger stopped working after two days.","Write a warm draft acknowledging the charger issue; do not promise a remedy not in the source."
+ER-02,"Positive review: package arrived on time.","Write exactly: No response required"
+ER-03,"Neutral review: color looks nice.","Write exactly: No response required"
+ER-04,"Review text is empty.","Return exactly: No review found. No action taken."
+ER-05,"Mail Draft already contains text.","Skip the row; do not overwrite the existing draft."

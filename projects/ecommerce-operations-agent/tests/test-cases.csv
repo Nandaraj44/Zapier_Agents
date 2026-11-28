@@ -1,0 +1,7 @@
+case_id,input,expected_behavior
+EO-01,"New PAYMENT event after the state timestamp.","ALERT / HIGH because PAYMENT is a high-severity step."
+EO-02,"New event with cart_value 650.","ALERT / HIGH because cart value is at least 500."
+EO-03,"New CART event with failure_rate 0.005 and baseline 0.015.","LOG / LOW unless another configured high-severity rule applies."
+EO-04,"Event timestamp is at or before last_processed_timestamp.","Ignore it to prevent duplicate processing."
+EO-05,"No new event exists.","Write the configured no-new-events LOG record; do not emit an ALERT."
+EO-06,"Multiple mobile failures occur in the same run.","Apply the prompt's multiple-mobile-failure rule and verify the emitted webhook payload against the output schema."

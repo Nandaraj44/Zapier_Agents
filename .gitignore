@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+incoming/
+private/
+*.zip
+*.pdf
+*.wav
+*.mp3
+*.m4a
+recordings/
+transcripts/
+.DS_Store
+Thumbs.db

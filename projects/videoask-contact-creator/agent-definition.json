@@ -1,0 +1,46 @@
+{
+  "format": "sanitized-zapier-agent-archive",
+  "portability": "Documentation snapshot; not a direct import file",
+  "name": "VideoAsk Contact Creator",
+  "workflow": {
+    "name": "Untitled agent",
+    "type": "BOT_DIRECT_MESSAGE",
+    "enabled": false,
+    "instructions_file": "instructions.md",
+    "trigger": {
+      "name": "On Demand",
+      "description": "Start the agent when the user decides to.",
+      "type": "read",
+      "authentication_required": false,
+      "required_input_fields": [
+        null
+      ]
+    },
+    "actions": [
+      {
+        "name": "Google Drive: Upload File",
+        "app": "Google Drive",
+        "description": "Copies an existing file from another service to Google Drive.",
+        "type": "write",
+        "authentication_required": true,
+        "required_input_fields": [
+          "file",
+          "drive",
+          "folder",
+          "convert",
+          "new_name",
+          "new_extension"
+        ]
+      }
+    ]
+  },
+  "configured_apps": [
+    "Google Drive"
+  ],
+  "redactions": [
+    "Agent/account/workflow/authentication IDs",
+    "Account owner metadata",
+    "Authentication references and configured action values",
+    "Personal email addresses and profile/location/employer details in instructions"
+  ]
+}

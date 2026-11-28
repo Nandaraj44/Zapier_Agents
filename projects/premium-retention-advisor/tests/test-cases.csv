@@ -1,0 +1,7 @@
+case_id,input,expected_behavior
+PR-01,"CUST-SYN-001 with 45 days to renewal, low spend, unused lounge, and no redemptions.","Mark at risk under the synthetic rule; recommend only an offer whose fixture eligibility rule passes."
+PR-02,"CUST-SYN-002 with 75 days to renewal and no risk signals.","Do not recommend an offer; keep data outside the alert email."
+PR-03,"Customer due in 20 days.","Exclude because the sample prompt's window starts at 30 days."
+PR-04,"Offer does not meet its eligibility rule.","Do not recommend it, even if it is LOW cost."
+PR-05,"Test RM email notification.","Send only to the synthetic mapped RM address; never contact a customer."
+PR-06,"Test with a real customer account or card number.","Do not use real financial/customer data in this test repository."

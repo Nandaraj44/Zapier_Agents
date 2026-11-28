@@ -1,0 +1,3 @@
+cust_id,rm_id,tier,tenure_months,annual_fee_due_date
+CUST-SYN-001,RM-SYN-01,Premium,36,2027-01-12
+CUST-SYN-002,RM-SYN-02,Premium,18,2027-02-11

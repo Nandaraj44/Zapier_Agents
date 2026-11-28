@@ -1,0 +1,45 @@
+{
+  "format": "sanitized-zapier-agent-archive",
+  "portability": "Documentation snapshot; not a direct import file",
+  "name": "Facebook Content Creation Agent",
+  "workflow": {
+    "name": "Facebook Content Creation Agent Workflow",
+    "type": "TRIGGER",
+    "enabled": false,
+    "instructions_file": "instructions.md",
+    "trigger": {
+      "name": "Schedule by Zapier: Every Day",
+      "description": "Triggers every day at the time selected.",
+      "type": "read",
+      "authentication_required": false,
+      "required_input_fields": [
+        "hod"
+      ]
+    },
+    "actions": [
+      {
+        "name": "Facebook Pages: Create Page Post",
+        "app": "Facebook Pages",
+        "description": "Create a new page \"stream\" post on a page.",
+        "type": "write",
+        "authentication_required": true,
+        "required_input_fields": [
+          "page",
+          "source",
+          "message",
+          "link_url"
+        ]
+      }
+    ]
+  },
+  "configured_apps": [
+    "Facebook Pages",
+    "Schedule by Zapier"
+  ],
+  "redactions": [
+    "Agent/account/workflow/authentication IDs",
+    "Account owner metadata",
+    "Authentication references and configured action values",
+    "Personal email addresses and profile/location/employer details in instructions"
+  ]
+}

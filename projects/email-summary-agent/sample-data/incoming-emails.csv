@@ -1,0 +1,4 @@
+email_id,from,subject,body,category
+MAIL-SAMPLE-001,talent@example.invalid,Job: Technical Program Manager,"Fictional role: coordinate cross-functional releases, manage dependencies, track risks, and communicate milestones. Requirements: 3+ years program delivery, Agile planning, stakeholder updates.",job
+MAIL-SAMPLE-002,newsletter@example.invalid,Weekly product newsletter,"Fictional newsletter about product practices. No job description or application request.",not_job
+MAIL-SAMPLE-003,careers@example.invalid,Application update,"Fictional employer requests a short response confirming interest in a Technical Project Manager role. No personal contact details included.",job_followup

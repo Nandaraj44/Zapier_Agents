@@ -1,0 +1,3 @@
+row_id,email_from,mobile_number,company,email_summary,ats_keywords,match_score,draft_status
+SAMPLE-001,talent@example.invalid,REDACTED,[SAMPLE_COMPANY],"Fictional role emphasizes cross-team release delivery and risk tracking.","program delivery; Agile; dependency management",86,No draft (below configured threshold)
+SAMPLE-002,careers@example.invalid,REDACTED,[SAMPLE_COMPANY],"Fictional follow-up asking the candidate to confirm interest.","project management; stakeholder communication",91,Draft only; requires human review

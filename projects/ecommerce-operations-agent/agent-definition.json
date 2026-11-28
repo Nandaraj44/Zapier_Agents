@@ -1,0 +1,77 @@
+{
+  "format": "sanitized-zapier-agent-archive",
+  "portability": "Documentation snapshot; not a direct import file",
+  "name": "E-commerce Operations Agent",
+  "workflow": {
+    "name": "Untitled agent",
+    "type": "BOT_DIRECT_MESSAGE",
+    "enabled": false,
+    "instructions_file": "instructions.md",
+    "trigger": {
+      "name": "On Demand",
+      "description": "Start the agent when the user decides to.",
+      "type": "read",
+      "authentication_required": false,
+      "required_input_fields": [
+        null
+      ]
+    },
+    "actions": [
+      {
+        "name": "Google Sheets: Get Many Spreadsheet Rows (Advanced)",
+        "app": "Google Sheets",
+        "description": "Return up to 1,500 rows as a single JSON value or as line items.",
+        "type": "search",
+        "authentication_required": true,
+        "required_input_fields": [
+          "drive",
+          "range",
+          "first_row",
+          "row_count",
+          "worksheet",
+          "spreadsheet",
+          "output_format"
+        ]
+      },
+      {
+        "name": "Google Sheets: Update Spreadsheet Row(s)",
+        "app": "Google Sheets",
+        "description": "Update one or more rows in a specific spreadsheet (with line item support).",
+        "type": "write",
+        "authentication_required": true,
+        "required_input_fields": [
+          "drive",
+          "worksheet",
+          "spreadsheet"
+        ]
+      },
+      {
+        "name": "Webhooks by Zapier: POST",
+        "app": "Webhooks by Zapier",
+        "description": "Fire off a single POST request as a form or JSON.",
+        "type": "write",
+        "authentication_required": false,
+        "required_input_fields": [
+          "url",
+          "auth",
+          "data",
+          "file",
+          "headers",
+          "unflatten",
+          "payload_type",
+          "wrap_in_array"
+        ]
+      }
+    ]
+  },
+  "configured_apps": [
+    "Google Sheets",
+    "Webhooks by Zapier"
+  ],
+  "redactions": [
+    "Agent/account/workflow/authentication IDs",
+    "Account owner metadata",
+    "Authentication references and configured action values",
+    "Personal email addresses and profile/location/employer details in instructions"
+  ]
+}
